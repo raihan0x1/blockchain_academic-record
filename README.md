@@ -1,7 +1,8 @@
-<h1 align="center">Trustless Academic Records</h1>
-<p align="center">
-  <em>Issue, approve, and verify student activity credentials on a permissioned blockchain, with certificate files on IPFS.</em>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/banner-dark.webp">
+  <img alt="Trustless Academic Records — IEEE 3ICT 2025" src="./docs/banner-light.webp">
+</picture>
+
 <p align="center">
   Code behind the IEEE 3ICT 2025 paper<br>
   <a href="https://doi.org/10.1109/3ICT68299.2025.11442139"><strong>Towards Trustless Academic Records in Higher Education: Integrating Blockchain and IPFS for Verifiable Student Credentials</strong></a>
