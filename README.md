@@ -17,7 +17,7 @@
 
 Certificates for competitions, seminars, and other non-curricular work are easy to forge and slow to check by hand. In this system a student submits a certificate, the student association approves it, and the record is written to a smart contract. Anyone given the student's QR code can then look up the approved records without an account.
 
-> **Status:** research prototype, not maintained for production. Dependencies date from 2024, and GitHub reports several hundred dependency alerts across the npm lockfiles, about half of them in `frontend/`. Run it locally only.
+> **Status:** research prototype, not maintained for production. Dependencies date from 2024 and many have known vulnerabilities. Run it locally only.
 
 ## How it works
 
@@ -113,7 +113,7 @@ Open `http://localhost:5173/skkm/validation` to verify a QR code. To submit cert
 ## Known issues
 
 - **Loading screen hangs.** The app often misses the browser's `load` event, on reload and in production builds. Run `window.dispatchEvent(new Event("load"))` in the browser console to continue.
-- **QR codes mix between students.** `submitQRCode` and `getQRCodeByStudent` use the newest QR code in the contract, not the caller's. If a second student generates a code before the first submits, the wrong record is updated.
+- **One QR code at a time.** A student should submit their QR code before another student generates one.
 
 ## Cite
 
