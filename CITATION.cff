@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Towards Trustless Academic Records in Higher Education: Integrating Blockchain and IPFS for Verifiable Student Credentials"
+type: software
+authors:
+  - family-names: Syaifudin
+    given-names: Yan Watequlis
+  - family-names: Prasetya
+    given-names: Abiyasa Putra
+  - family-names: Djunaedi
+    given-names: Raihan Hidayatullah
+  - family-names: Saputra
+    given-names: Pramana Yoga
+  - family-names: Htet
+    given-names: Hein
+  - family-names: Sunandar
+    given-names: Asep
+  - family-names: Apriliyanto
+    given-names: Salies
+  - family-names: Firdaus
+    given-names: Vipkas Al Hadid
+  - family-names: Maskur
+repository-code: "https://github.com/raihan0x1/blockchain_academic-record"
+preferred-citation:
+  type: conference-paper
+  title: "Towards Trustless Academic Records in Higher Education: Integrating Blockchain and IPFS for Verifiable Student Credentials"
+  authors:
+    - family-names: Syaifudin
+      given-names: Yan Watequlis
+    - family-names: Prasetya
+      given-names: Abiyasa Putra
+    - family-names: Djunaedi
+      given-names: Raihan Hidayatullah
+    - family-names: Saputra
+      given-names: Pramana Yoga
+    - family-names: Htet
+      given-names: Hein
+    - family-names: Sunandar
+      given-names: Asep
+    - family-names: Apriliyanto
+      given-names: Salies
+    - family-names: Firdaus
+      given-names: Vipkas Al Hadid
+    - family-names: Maskur
+  collection-title: "2025 International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT)"
+  conference:
+    name: "2025 International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT)"
+    city: Sakhir
+    country: BH
+    date-start: 2025-11-17
+    date-end: 2025-11-19
+  publisher:
+    name: IEEE
+  year: 2025
+  month: 11
+  start: 1
+  end: 8
+  doi: 10.1109/3ICT68299.2025.11442139
