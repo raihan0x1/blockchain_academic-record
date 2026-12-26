@@ -49,7 +49,7 @@ sequenceDiagram
     W-->>V: Student, activities, points, approval stage
 ```
 
-**SKKM** is the student activity credit. **HMJ** is the departmental student association and **BEM** is the student executive board. Users sign their own transactions in the browser wallet, so there is no application server. The contract checks the caller's role on every write. Four Besu validators agree on blocks with QBFT, and gas is free.
+**SKKM** is the student activity credit. **HMJ** is the departmental student association and **BEM** is the student executive board ("SEB" in the interface). Users sign their own transactions in the browser wallet, so there is no application server. The contract checks the caller's role on every write. Four Besu validators agree on blocks with QBFT, and gas is free.
 
 ## What is in each folder
 
@@ -64,7 +64,7 @@ sequenceDiagram
 
 ## Run it
 
-You need [Besu](https://besu.hyperledger.org/) with Java 21, Node.js with npm, `jq`, and `curl`. These steps were last run in December 2026 with Besu 24.9.1 and Node.js 24. MetaMask login and IPFS upload were not part of that run.
+You need [Besu](https://besu.hyperledger.org/) with Java 21, Node.js with npm, `jq`, and `curl`. These steps were last run in December 2026 with Besu 24.9.1 and Node.js 24. MetaMask login and IPFS upload were not part of that run. Each step starts from the repository root.
 
 **1. Start the network**
 
